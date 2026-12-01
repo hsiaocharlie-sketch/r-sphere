@@ -1,0 +1,436 @@
+{
+ "meta": {
+  "name": "昭陵六骏被盗卖事件",
+  "note": "人物、机构与文物都作为节点；来源多为新闻转述，各说法不一处均已在事件中注明"
+ },
+ "people": [
+  {
+   "id": "erjun",
+   "name": "昭陵二骏",
+   "note": "飒露紫、拳毛騧：唐太宗昭陵六骏石刻中被盗运出境的两件，现藏美国宾夕法尼亚大学博物馆（文物）",
+   "alias": [
+    "飒露紫",
+    "拳毛騧",
+    "Saluzi",
+    "Quanmaogua"
+   ]
+  },
+  {
+   "id": "sijun",
+   "name": "昭陵四骏",
+   "note": "六骏中其余四件（特勤骠、青骓、什伐赤、白蹄乌），现藏西安碑林博物馆（文物）",
+   "alias": [
+    "特勤骠",
+    "青骓",
+    "什伐赤",
+    "白蹄乌"
+   ]
+  },
+  {
+   "id": "lishimin",
+   "name": "唐太宗李世民",
+   "note": "唐朝第二位皇帝，下令雕刻六骏石刻立于昭陵（626—649年在位）",
+   "alias": [
+    "李世民",
+    "唐太宗",
+    "Taizong of Tang"
+   ]
+  },
+  {
+   "id": "yuankewen",
+   "name": "袁克文",
+   "note": "袁世凯之子，近代收藏家；据《石交录》载曾令文物商运六骏至洹上村",
+   "alias": [
+    "袁寒云"
+   ]
+  },
+  {
+   "id": "yuanshikai",
+   "name": "袁世凯",
+   "note": "民国初年大总统；1914年6月13日颁布《严禁私自售运古物令》"
+  },
+  {
+   "id": "luqinzhai",
+   "name": "卢芹斋",
+   "note": "古董商，纽约来远公司老板；经手昭陵二骏，卖给宾大博物馆",
+   "alias": [
+    "C.T. Loo",
+    "Loo Ching-tsai"
+   ]
+  },
+  {
+   "id": "gaodeng",
+   "name": "高登",
+   "note": "1918年时任美国宾夕法尼亚大学博物馆馆长",
+   "alias": [
+    "George Byron Gordon"
+   ]
+  },
+  {
+   "id": "johnson",
+   "name": "埃尔德里奇·约翰逊",
+   "note": "美国富商、慈善家，出资购二骏并捐给宾大博物馆",
+   "alias": [
+    "Eldridge R. Johnson",
+    "埃利基·R·约翰逊"
+   ]
+  },
+  {
+   "id": "penn",
+   "name": "宾夕法尼亚大学博物馆",
+   "note": "美国费城，现收藏昭陵二骏（机构）",
+   "alias": [
+    "宾大博物馆",
+    "Penn Museum"
+   ]
+  },
+  {
+   "id": "zhaolingmuseum",
+   "name": "昭陵博物馆",
+   "note": "陕西礼泉，2017年发文呼吁宾大归还二骏（机构）"
+  },
+  {
+   "id": "beilin",
+   "name": "西安碑林博物馆",
+   "note": "现陈列昭陵四骏（机构）"
+  },
+  {
+   "id": "beiyang",
+   "name": "北洋政府",
+   "note": "据部分报道，曾查获被盗运的其余四骏（机构）"
+  },
+  {
+   "id": "chenwenping",
+   "name": "陈文平",
+   "note": "《流失海外的国宝》作者，据报道找到二骏走私电报和往来书信"
+  },
+  {
+   "id": "zhouxiuqin",
+   "name": "周秀琴",
+   "note": "宾大博物馆工作人员，2001年发表《太宗皇帝和他的六匹战马》"
+  },
+  {
+   "id": "yangzhenning",
+   "name": "杨振宁",
+   "note": "物理学家；据报道1972年尼克松访华前夕曾提议送还二骏",
+   "alias": [
+    "Chen-Ning Yang"
+   ]
+  }
+ ],
+ "relations": [
+  {
+   "a": "lishimin",
+   "b": "erjun",
+   "type": "work",
+   "aIs": "下令雕刻者",
+   "bIs": "石刻",
+   "events": [
+    {
+     "label": "下令雕刻六骏石刻，立于昭陵",
+     "date": "唐代",
+     "note": "英文维基称石刻由唐太宗下令制作；昭陵博物馆也称其为太宗所立",
+     "src": {
+      "title": "Wikipedia: Six Steeds of Zhao Mausoleum",
+      "url": "https://en.wikipedia.org/wiki/Six_Steeds_of_Zhao_Mausoleum"
+     }
+    }
+   ]
+  },
+  {
+   "a": "lishimin",
+   "b": "sijun",
+   "type": "work",
+   "aIs": "下令雕刻者",
+   "bIs": "石刻",
+   "events": [
+    {
+     "label": "下令雕刻六骏石刻，立于昭陵",
+     "date": "唐代",
+     "src": {
+      "title": "Wikipedia: Six Steeds of Zhao Mausoleum",
+      "url": "https://en.wikipedia.org/wiki/Six_Steeds_of_Zhao_Mausoleum"
+     }
+    }
+   ]
+  },
+  {
+   "a": "erjun",
+   "b": "sijun",
+   "type": "other",
+   "aIs": "同属六骏",
+   "bIs": "同属六骏",
+   "events": [
+    {
+     "label": "六骏原为一组，昭陵博物馆主张应保持整体完整",
+     "date": "2017",
+     "note": "这是昭陵博物馆的主张，宾大方面未采纳",
+     "src": {
+      "title": "澎湃新闻：昭陵博物馆发文吁美国宾大博物馆：还我昭陵二骏！（2017-01-13）",
+      "url": "https://www.thepaper.cn/newsDetail_forward_1598288"
+     }
+    }
+   ]
+  },
+  {
+   "a": "yuanshikai",
+   "b": "yuankewen",
+   "type": "kin",
+   "aIs": "父亲",
+   "bIs": "儿子"
+  },
+  {
+   "a": "yuankewen",
+   "b": "erjun",
+   "type": "other",
+   "aIs": "欲得者（未收）",
+   "bIs": "石刻",
+   "events": [
+    {
+     "label": "令文物商将昭陵石骏运往洹上村；因石体笨重，文物商将两骏剖开运走，袁克文怒斥不受",
+     "date": "约1913—1914",
+     "note": "澎湃新闻转述罗振玉《石交录》的记载。各来源时间不一：环球网等称约1913年前后，澎湃称1914年前后。凤凰网称他“据传”使人敲成数段盗走，说法不同，均无档案佐证",
+     "src": {
+      "title": "澎湃新闻：昭陵博物馆发文吁美国宾大博物馆：还我昭陵二骏！（2017-01-13）",
+      "url": "https://www.thepaper.cn/newsDetail_forward_1598288"
+     }
+    },
+    {
+     "label": "石刻被运出，后被驻京美国文物商购得并运往美国",
+     "date": "约1914—1916",
+     "note": "澎湃新闻转述《石交录》；“驻京美国文物商”未具名。是否即卢芹斋，各来源说法不一",
+     "src": {
+      "title": "澎湃新闻：昭陵博物馆发文吁美国宾大博物馆：还我昭陵二骏！（2017-01-13）",
+      "url": "https://www.thepaper.cn/newsDetail_forward_1598288"
+     }
+    }
+   ]
+  },
+  {
+   "a": "yuanshikai",
+   "b": "erjun",
+   "type": "other",
+   "aIs": "颁令禁运古物者",
+   "bIs": "文物",
+   "events": [
+    {
+     "label": "颁布《严禁私自售运古物令》，禁止私自售运古物出口",
+     "date": "1914-06-13",
+     "note": "昭陵博物馆援引此令，主张二骏未经政府批准不得出口、宾大购买不合法；宾大方面称交易合法（见环球网报道），双方说法不一",
+     "src": {
+      "title": "澎湃新闻：昭陵博物馆发文吁美国宾大博物馆：还我昭陵二骏！（2017-01-13）",
+      "url": "https://www.thepaper.cn/newsDetail_forward_1598288"
+     }
+    }
+   ]
+  },
+  {
+   "a": "luqinzhai",
+   "b": "erjun",
+   "type": "other",
+   "aIs": "经手人",
+   "bIs": "文物",
+   "events": [
+    {
+     "label": "英文维基称卢芹斋于1914年出售二骏",
+     "date": "1914",
+     "note": "英文维基只有这一句，没有细节；与其他来源称的1918年不同",
+     "src": {
+      "title": "Wikipedia: Six Steeds of Zhao Mausoleum",
+      "url": "https://en.wikipedia.org/wiki/Six_Steeds_of_Zhao_Mausoleum"
+     }
+    },
+    {
+     "label": "二骏被收购，卢芹斋运至纽约",
+     "date": "约1915—1917",
+     "note": "凤凰网称约1915年偷运至纽约；个人博客称约1916至1917年运美，并称先向纽约大都会博物馆谎称借展。均为转述，未见档案",
+     "src": {
+      "title": "凤凰网国学：流落美国百余年“昭陵二骏”还能重归故里吗？",
+      "url": "https://iguoxue.ifeng.com/51458402/news.shtml"
+     }
+    },
+    {
+     "label": "陈文平找到二骏的走私电报与往来书信",
+     "date": "2013",
+     "note": "中新网标题为“专家发现盗卖昭陵二骏书信”，页面读取时出现乱码，书信内容未能核对",
+     "src": {
+      "title": "中新网：专家发现盗卖昭陵二骏书信 将促六骏合璧（2013-11-21）",
+      "url": "https://www.chinanews.com/cul/2013/11-21/5529312.shtml"
+     }
+    }
+   ]
+  },
+  {
+   "a": "luqinzhai",
+   "b": "gaodeng",
+   "type": "other",
+   "aIs": "卖方",
+   "bIs": "买方",
+   "events": [
+    {
+     "label": "高登向卢芹斋购买二骏；卢芹斋索价15万美元，最终以12.5万美元成交",
+     "date": "1918",
+     "note": "澎湃新闻、环球网均称1918年、12.5万美元。凤凰网则称1918年先借给宾大展览，1921年由约翰逊出资12.5万美元买下，年份不同",
+     "src": {
+      "title": "澎湃新闻：昭陵博物馆发文吁美国宾大博物馆：还我昭陵二骏！（2017-01-13）",
+      "url": "https://www.thepaper.cn/newsDetail_forward_1598288"
+     }
+    }
+   ]
+  },
+  {
+   "a": "gaodeng",
+   "b": "penn",
+   "type": "other",
+   "aIs": "馆长",
+   "bIs": "博物馆",
+   "events": [
+    {
+     "label": "任宾大博物馆馆长时购得二骏",
+     "date": "1918",
+     "src": {
+      "title": "环球网：关于昭陵二骏流失与宾大1918年购买的报道",
+      "url": "https://m.huanqiu.com/article/9CaKrnJZSXp"
+     }
+    }
+   ]
+  },
+  {
+   "a": "johnson",
+   "b": "penn",
+   "type": "other",
+   "aIs": "捐赠者",
+   "bIs": "受赠博物馆",
+   "events": [
+    {
+     "label": "出资购二骏并捐给宾大博物馆（基座上至今立有捐赠者牌子）",
+     "date": "1918（一说1921）",
+     "note": "澎湃新闻称约翰逊捐款15万美元；凤凰网称他出资12.5万美元。金额与年份各来源不一",
+     "src": {
+      "title": "澎湃新闻：昭陵博物馆发文吁美国宾大博物馆：还我昭陵二骏！（2017-01-13）",
+      "url": "https://www.thepaper.cn/newsDetail_forward_1598288"
+     }
+    }
+   ]
+  },
+  {
+   "a": "penn",
+   "b": "erjun",
+   "type": "other",
+   "aIs": "收藏方",
+   "bIs": "文物",
+   "events": [
+    {
+     "label": "二骏入藏宾大博物馆",
+     "date": "1918（一说1921）",
+     "src": {
+      "title": "澎湃新闻：昭陵博物馆发文吁美国宾大博物馆：还我昭陵二骏！（2017-01-13）",
+      "url": "https://www.thepaper.cn/newsDetail_forward_1598288"
+     }
+    },
+    {
+     "label": "宾大称交易合法，并列出各种收据清单",
+     "note": "环球网转述宾大博物馆的说法，未经核实",
+     "src": {
+      "title": "环球网：关于昭陵二骏流失与宾大1918年购买的报道",
+      "url": "https://m.huanqiu.com/article/9CaKrnJZSXp"
+     }
+    }
+   ]
+  },
+  {
+   "a": "zhaolingmuseum",
+   "b": "penn",
+   "type": "other",
+   "aIs": "索还方",
+   "bIs": "收藏方",
+   "events": [
+    {
+     "label": "发文《昭陵“二骏”，中国等你回家》，呼吁宾大归还二骏",
+     "date": "2017-01",
+     "note": "澎湃新闻2017年1月13日刊发，称“日前”发文；援引《国际博物馆协会职业道德准则》、美国判例及1914年禁运令",
+     "src": {
+      "title": "澎湃新闻：昭陵博物馆发文吁美国宾大博物馆：还我昭陵二骏！（2017-01-13）",
+      "url": "https://www.thepaper.cn/newsDetail_forward_1598288"
+     }
+    },
+    {
+     "label": "呼吁宾大归还二骏的报道",
+     "src": {
+      "title": "China appeals to Penn Museum to return two stone horse reliefs",
+      "url": "https://www.newsgd.com/node_ee25b9577b/1c8322f2ff.shtml"
+     }
+    }
+   ]
+  },
+  {
+   "a": "zhouxiuqin",
+   "b": "penn",
+   "type": "other",
+   "aIs": "工作人员",
+   "bIs": "博物馆",
+   "events": [
+    {
+     "label": "发表《太宗皇帝和他的六匹战马》，披露接触到的一手资料",
+     "date": "2001",
+     "note": "香港《东方》杂志。文中内容我们未能读到",
+     "src": {
+      "title": "环球网：关于昭陵二骏流失与宾大1918年购买的报道",
+      "url": "https://m.huanqiu.com/article/9CaKrnJZSXp"
+     }
+    }
+   ]
+  },
+  {
+   "a": "yangzhenning",
+   "b": "penn",
+   "type": "other",
+   "aIs": "提议者",
+   "bIs": "博物馆",
+   "events": [
+    {
+     "label": "尼克松访华前夕，杨振宁提议送还二骏，未被采纳",
+     "date": "1972",
+     "note": "环球网转述，未见其他来源核对",
+     "src": {
+      "title": "环球网：关于昭陵二骏流失与宾大1918年购买的报道",
+      "url": "https://m.huanqiu.com/article/9CaKrnJZSXp"
+     }
+    }
+   ]
+  },
+  {
+   "a": "beiyang",
+   "b": "sijun",
+   "type": "other",
+   "aIs": "查获方",
+   "bIs": "石刻",
+   "events": [
+    {
+     "label": "据报道，其余四骏在偷运出关时被查获",
+     "note": "凤凰网与个人博客均称由北洋政府查获；博客未说明地点，也未见档案，仅作参考",
+     "src": {
+      "title": "凤凰网国学：流落美国百余年“昭陵二骏”还能重归故里吗？",
+      "url": "https://iguoxue.ifeng.com/51458402/news.shtml"
+     }
+    }
+   ]
+  },
+  {
+   "a": "beilin",
+   "b": "sijun",
+   "type": "other",
+   "aIs": "收藏方",
+   "bIs": "文物",
+   "events": [
+    {
+     "label": "四骏现陈列于西安碑林博物馆",
+     "src": {
+      "title": "Wikipedia: Six Steeds of Zhao Mausoleum",
+      "url": "https://en.wikipedia.org/wiki/Six_Steeds_of_Zhao_Mausoleum"
+     }
+    }
+   ]
+  }
+ ]
+}
