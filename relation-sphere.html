@@ -649,16 +649,10 @@ function draw() {
 /* ───────── 界面：信息卡、筛选、搜索 ───────── */
 const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function updateCard() {
-  const p = people.get(centerId), list = neighborsOf(centerId), cnt = {};
-  const nOwn = list.filter(x => hasOwn(x.id)).length;
+  const p = people.get(centerId);
   const au = p.author && people.get(p.author);
   const fict = p.fictional ? '<div class="ct"><span>虚构人物' + (p.work ? ' · 出自' + esc(p.work) : '') + '</span>' + (au ? '<span>作者：<a href="#" id="goauthor">' + esc(au.name) + '</a></span>' : '') + '</div>' : '';
-  list.forEach(x => cnt[x.type] = (cnt[x.type]||0)+1);
-  const parts = Object.keys(TYPES).filter(t => cnt[t]).map(t => '<b style="color:' + hex(t) + '">' + TYPES[t].name + ' ' + cnt[t] + '</b>');
-  elCard.innerHTML = '<div class="nm">' + esc(p.name) + '</div><div class="nt">' + esc(p.note) + '</div>' + fict +
-    '<div class="ct"><span>' + ((roleOff.size || onlyOwn) ? '显示 ' + list.length + ' / 共 ' + neighborsAll(centerId).length : '共 ' + list.length) + ' 位亲友</span>' + parts.join('') +
-    (nOwn ? '<span class="ownk"><i></i>有自己的关系网 ' + nOwn + '</span>' : '') + '</div>' +
-    '<div class="ct">拖动旋转 · 点人物切换主角 · 点关系线或文字看详情 · 双指缩放</div>';
+  elCard.innerHTML = '<div class="nm">' + esc(p.name) + '</div><div class="nt">' + esc(p.note) + '</div>' + fict;
   const ga = document.getElementById('goauthor'); if (ga) ga.onclick = ev => { ev.preventDefault(); goTo(p.author); };
   buildFilter();
   requestAnimationFrame(() => resize(false));
